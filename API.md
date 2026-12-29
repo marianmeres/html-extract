@@ -540,7 +540,7 @@ type MainContentVia = "selector" | "semantic" | "scored";
 ### `Logger`
 
 The console-compatible logger interface from
-[`@marianmeres/clog`](https://jsr.io/@marianmeres/clog), re-exported so you can type your
+[`@marianmeres/clog`](https://github.com/marianmeres/clog), re-exported so you can type your
 own logger without depending on clog. The import is type-only — no clog code is pulled in
 at runtime, and `console` satisfies it as-is.
 

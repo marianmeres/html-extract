@@ -69,11 +69,11 @@ pick(html, { price: { selector: ".price", attr: "data-value" } });
 This is the **document** layer of a three-package pipeline, and a _sibling_ of the
 crawler rather than a layer on top of it:
 
-| Package                                                                 | Job                                                                 |
-| ----------------------------------------------------------------------- | ------------------------------------------------------------------- |
-| [`@marianmeres/page-fetcher`](https://jsr.io/@marianmeres/page-fetcher) | transport — fetch one URL, normalized result                        |
-| [`@marianmeres/crawler`](https://jsr.io/@marianmeres/crawler)           | orchestration — links, scope, depth, politeness, jobs, persistence  |
-| **`@marianmeres/html-extract`**                                         | **document — HTML in, structured content out** (depends on neither) |
+| Package                                                                    | Job                                                                 |
+| -------------------------------------------------------------------------- | ------------------------------------------------------------------- |
+| [`@marianmeres/page-fetcher`](https://github.com/marianmeres/page-fetcher) | transport — fetch one URL, normalized result                        |
+| [`@marianmeres/crawler`](https://github.com/marianmeres/crawler)           | orchestration — links, scope, depth, politeness, jobs, persistence  |
+| **`@marianmeres/html-extract`**                                            | **document — HTML in, structured content out** (depends on neither) |
 
 Because it depends on neither, it works just as well on an email body, a file from
 disk, or a single hand-fetched string.
@@ -81,7 +81,7 @@ disk, or a single hand-fetched string.
 ### Out of scope, on purpose
 
 Fetching, charset decoding, JavaScript execution, a scraping DSL, semantic understanding
-(summarize/classify — that is [`@marianmeres/llm-task`](https://jsr.io/@marianmeres/llm-task)),
+(summarize/classify — that is [`@marianmeres/llm-task`](https://github.com/marianmeres/llm-task)),
 persistence, non-HTML formats, and XSS sanitization (see below).
 
 ## Main-content extraction is a heuristic
@@ -134,7 +134,7 @@ walked iteratively rather than recursively.
 ## Logging
 
 Every function accepts an optional `logger` (the `Logger` interface from
-[`@marianmeres/clog`](https://jsr.io/@marianmeres/clog); `console` satisfies it). The
+[`@marianmeres/clog`](https://github.com/marianmeres/clog); `console` satisfies it). The
 default is `undefined` — completely silent, as a pure library should be.
 
 ```typescript
